@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1440" height="560" preserveAspectRatio="none" viewBox="0 0 1440 560"><g mask="url(&quot;#SvgjsMask1551&quot;)" fill="none"><rect width="1440" height="560" x="0" y="0" fill="url(&quot;#SvgjsLinearGradient1552&quot;)"></rect><path d="M-72.79813843026615 498.1151444761881L85.06910361975581 484.3035504547081 71.25750959827583 326.4363084046862-86.60973245174614 340.24790242616615z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float1"></path><path d="M704.0045897500077 572.655051685725L652.901735563336 446.1710491162444 526.4177329938555 497.27390330291587 577.5205871805271 623.7579058723966z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float3"></path><path d="M33.484344658422415 139.23028515868555L134.8136325784833 160.7684901954453 156.35183761524303 59.439202275384446 55.02254969518218 37.90099723862468z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float2"></path><path d="M-113.18 205.45 a114.43 114.43 0 1 0 228.86 0 a114.43 114.43 0 1 0 -228.86 0z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float1"></path><path d="M1343.9149968647976 155.61207207743848L1366.6343334910066 26.764311315444616 1237.7865727290127 4.044974689235602 1215.0672361028037 132.89273545122947z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float2"></path><path d="M391.2 464.96 a114.77 114.77 0 1 0 229.54 0 a114.77 114.77 0 1 0 -229.54 0z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float2"></path><path d="M1461.4444731479236 587.469999937673L1459.8216591500727 494.49904826694006 1366.85070747934 496.1218622647909 1368.4735214771906 589.0928139355238z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float2"></path><path d="M1202.83 223.96 a120.29 120.29 0 1 0 240.58 0 a120.29 120.29 0 1 0 -240.58 0z" fill="rgba(0, 25, 241, 0.4)" class="triangle-float2"></path></g><defs><mask id="SvgjsMask1551"><rect width="1440" height="560" fill="#ffffff"></rect></mask><linearGradient x1="50%" y1="100%" x2="50%" y2="0%" gradientUnits="userSpaceOnUse" id="SvgjsLinearGradient1552"><stop stop-color="rgba(158, 188, 218, 0)" offset="0"></stop><stop stop-color="rgba(249, 0, 255, 0.13)" offset="1"></stop></linearGradient><style>
+                @keyframes float1 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-10px, 0)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float1 {
+                    animation: float1 5s infinite;
+                }
+
+                @keyframes float2 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(-5px, -5px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float2 {
+                    animation: float2 4s infinite;
+                }
+
+                @keyframes float3 {
+                    0%{transform: translate(0, 0)}
+                    50%{transform: translate(0, -10px)}
+                    100%{transform: translate(0, 0)}
+                }
+
+                .triangle-float3 {
+                    animation: float3 6s infinite;
+                }
+            </style></defs></svg>

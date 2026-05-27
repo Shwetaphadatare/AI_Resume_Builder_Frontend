@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json", // Inherit from base tsconfig.json
+  "compilerOptions": {
+    "jsx": "react",
+    "baseUrl": ".", // Set base directory for imports
+    "paths": {
+      "@/*": ["./src/*"] // Alias for the src directory
+    }
+  },
+  "include": [
+    "src/**/*" // Explicitly include all files under the 'src' directory
+  ],
+  "exclude": [
+    "node_modules" // Exclude node_modules to avoid unnecessary processing
+  ]
+}

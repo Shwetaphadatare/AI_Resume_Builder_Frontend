@@ -1,0 +1,120 @@
+<!-- <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1440" height="560" preserveAspectRatio="none" viewBox="0 0 1440 560">
+  <defs>
+    <linearGradient id="shapeGradient" x1="50%" y1="0%" x2="50%" y2="100%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4568dc" />
+      <stop offset="100%" stop-color="#b06ab3" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="50%" y1="100%" x2="50%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(158, 188, 218, 0)" />
+      <stop offset="1" stop-color="rgba(249, 0, 255, 0.13)" />
+    </linearGradient>
+  </defs>
+
+  <g mask="url(#SvgjsMask1464)" fill="none">
+    <rect width="1440" height="560" x="0" y="0" fill="url(#backgroundGradient)"></rect>
+    <path d="M14 473.62 a131.61 131.61 0 1 0 263.22 0 a131.61 131.61 0 1 0 -263.22 0z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M187.9809916587575 271.6255569875219L182.44995835323908 166.08715446054794 76.91155582626509 171.61818776606634 82.44258913178349 277.1565902930403z" fill="url(#shapeGradient)" class="triangle-float2"></path>
+    <path d="M1107.39 526.68 a114.66 114.66 0 1 0 229.32 0 a114.66 114.66 0 1 0 -229.32 0z" fill="url(#shapeGradient)" class="triangle-float1"></path>
+    <path d="M483.58 134.09 a97.91 97.91 0 1 0 195.82 0 a97.91 97.91 0 1 0 -195.82 0z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M380.74118365479626 341.0724713222187L254.44427661247377 231.28424500311888 144.65605029337397 357.5811520454414 270.95295733569645 467.36937836454115z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M258.00618355812816 325.8716928787118L162.45849092547292 418.1410271127836 254.7278251595447 513.6887197454388 350.27551779219993 421.41938551136707z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+  </g>
+
+  <defs>
+    <mask id="SvgjsMask1464">
+      <rect width="1440" height="560" fill="#ffffff"></rect>
+    </mask>
+  </defs>
+
+  <style>
+    @keyframes float1 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(-10px, 0); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float1 {
+      animation: float1 5s infinite;
+    }
+
+    @keyframes float2 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(-5px, -5px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float2 {
+      animation: float2 4s infinite;
+    }
+
+    @keyframes float3 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(0, -10px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float3 {
+      animation: float3 6s infinite;
+    }
+  </style>
+</svg> -->
+
+
+
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.dev/svgjs" width="1440" height="560" preserveAspectRatio="none" viewBox="0 0 1440 560">
+  <defs>
+    <linearGradient id="shapeGradient" x1="50%" y1="0%" x2="50%" y2="100%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4568dc" />
+      <stop offset="100%" stop-color="#b06ab3" />
+    </linearGradient>
+  </defs>
+
+  <g mask="url(#SvgjsMask1464)" fill="none">
+    <!-- Removed the rect element for background gradient -->
+    <path d="M14 473.62 a131.61 131.61 0 1 0 263.22 0 a131.61 131.61 0 1 0 -263.22 0z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M187.9809916587575 271.6255569875219L182.44995835323908 166.08715446054794 76.91155582626509 171.61818776606634 82.44258913178349 277.1565902930403z" fill="url(#shapeGradient)" class="triangle-float2"></path>
+    <path d="M1107.39 526.68 a114.66 114.66 0 1 0 229.32 0 a114.66 114.66 0 1 0 -229.32 0z" fill="url(#shapeGradient)" class="triangle-float1"></path>
+    <path d="M483.58 134.09 a97.91 97.91 0 1 0 195.82 0 a97.91 97.91 0 1 0 -195.82 0z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M380.74118365479626 341.0724713222187L254.44427661247377 231.28424500311888 144.65605029337397 357.5811520454414 270.95295733569645 467.36937836454115z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+    <path d="M258.00618355812816 325.8716928787118L162.45849092547292 418.1410271127836 254.7278251595447 513.6887197454388 350.27551779219993 421.41938551136707z" fill="url(#shapeGradient)" class="triangle-float3"></path>
+  </g>
+
+  <defs>
+    <mask id="SvgjsMask1464">
+      <rect width="1440" height="560" fill="#ffffff"></rect>
+    </mask>
+  </defs>
+
+  <style>
+    @keyframes float1 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(-10px, 0); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float1 {
+      animation: float1 5s infinite;
+    }
+
+    @keyframes float2 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(-5px, -5px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float2 {
+      animation: float2 4s infinite;
+    }
+
+    @keyframes float3 {
+      0% { transform: translate(0, 0); }
+      50% { transform: translate(0, -10px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    .triangle-float3 {
+      animation: float3 6s infinite;
+    }
+  </style>
+</svg>
+
