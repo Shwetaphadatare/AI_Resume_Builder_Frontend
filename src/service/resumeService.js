@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const base_url = import.meta.env.VITE_MAIN_BASE_URL;
+const base_url ="https://ai-resume-builder-backend-uh4g.onrender.com/api/v1";
 
 const getAllResumesOfUser = async (userId) => {
   try {
